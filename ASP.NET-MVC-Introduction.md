@@ -1,5 +1,5 @@
 *Web Development Frameworks*
-[ ] Web Forms
-[ ] Web Pages
-[ ] MVC
+[x] Web Forms
+[x] Web Pages
+[x] MVC
 
